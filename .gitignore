@@ -1,0 +1,7 @@
+node_modules/
+*.tmp
+*.log
+.DS_Store
+# Local working store and config (the committed sample is in sample_data/)
+/qet-store.json
+/config.json

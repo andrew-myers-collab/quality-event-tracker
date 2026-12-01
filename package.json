@@ -1,0 +1,13 @@
+{
+  "name": "quality-event-tracker",
+  "version": "1.0.0",
+  "description": "Local tracker for NC, CAPA and complaint records with workflow rules, due-date clocks and checks.",
+  "license": "MIT",
+  "private": true,
+  "bin": { "qet": "bin/qet.js" },
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node demo.js"
+  }
+}
