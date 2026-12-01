@@ -1,5 +1,7 @@
 # quality-event-tracker
 
+[![ci](https://github.com/andrew-myers-collab/quality-event-tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/quality-event-tracker/actions/workflows/ci.yml)
+
 ## Problem
 
 Small teams often track nonconformances (NC), CAPAs, and complaints in spreadsheets with no workflow rules. Records skip steps, and due dates pass without notice. This tool keeps these records in one local JSON file. It enforces a state workflow per record type, runs due-date clocks, and reports overdue items and effectiveness checks. It is a light tracker and a teaching model. It uses Node.js only, with no npm packages.
