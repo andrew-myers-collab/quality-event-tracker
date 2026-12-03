@@ -250,7 +250,9 @@ test('committed SCAR sample equals the generator; sample-data --with-scar writes
   assert.deepEqual(JSON.parse(fs.readFileSync(SCAR_SAMPLE, 'utf8')), buildScarSampleStore());
   const out = path.join(tmpDir(), 'scar.json');
   assert.equal((await runCli(['sample-data', '--with-scar', '--out', out])).code, 0);
-  assert.equal(fs.readFileSync(out, 'utf8'), fs.readFileSync(SCAR_SAMPLE, 'utf8'));
+  // A Windows checkout can turn LF into CRLF, so compare the text with LF line ends.
+  const lf = (file) => fs.readFileSync(file, 'utf8').replace(/\r\n/g, '\n');
+  assert.equal(lf(out), lf(SCAR_SAMPLE));
 });
 
 test('CLI new SCAR adds a lazy counter; emptyStore().next keeps three keys', async () => {
