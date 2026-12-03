@@ -5,3 +5,5 @@ node_modules/
 # Local working store and config (the committed sample is in sample_data/)
 /qet-store.json
 /config.json
+/qet-store.json.lock
+/qet-store.json.audit.jsonl
